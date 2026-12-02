@@ -1,8 +1,59 @@
+# ╭───────────────────────────────────────────────╮
+# │ General exclusion of common project resources │
+# ├───────────────────────────────────────────────┤
+# │ Operating System Artifacts                    │
+# ╰───────────────────────────────────────────────╯ 
 
-# YABA Scaffold exceptions
-!AGENTS.md
-!.ai/**
-!.agents/**
-!.claude/**
-!backlog.config.yml
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.DS_Store?
+.LSOverride
+.apdisk
+.appdisk
+.AppleDouble/
+# AppleDouble metadata files (use macOS 'dot_clean -m .')
+._*
+
+# Network & Shared Drives
+Network Trash Folder/
+Temporary Items/
+
+# ==============================================================================
+# Logs & Temporary Files
+# ==============================================================================
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+
+# ==============================================================================
+# Languages & Package Managers
+# ==============================================================================
+# Python
+__pycache__/
+*.pyc
+results/.tfcache/
+results/*.log
+.local/
+results/logs/
+*.part
+.venv/
+venv/
+env/
+.terraform/
+
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+node_modules/
+dist/
+.astro/
+scratch/
 
